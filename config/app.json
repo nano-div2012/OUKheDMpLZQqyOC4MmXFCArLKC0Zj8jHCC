@@ -1,6 +1,6 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Html to apk",
+  "packageName": "com.web2apk.htmltoapk52ih",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": []
 }
